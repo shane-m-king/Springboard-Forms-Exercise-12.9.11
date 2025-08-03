@@ -1,0 +1,85 @@
+#confirm {
+  color:aliceblue
+}
+
+form {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color:rgb(204, 211, 200) 
+}
+
+input {
+  color: #00ffcc; 
+  background-color: #0f0f0f;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px;
+}
+
+textarea {
+  color: #00ffcc; 
+  background-color: #0f0f0f;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px;
+  vertical-align: top;
+}
+
+.checkbox {
+  width: auto;
+  transform: scale(1.5);
+}
+
+::placeholder {
+  color: #405e58; 
+}
+
+button {
+  background-color: #0f0f0f;
+  color: #00ffcc;
+  border: 2px solid #00ffcc;
+  float: right;
+  padding: 10px 20px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffcc, 0 0 40px #00ffcc;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #00ffcc;
+  color: #0f0f0f;
+  box-shadow: 0 0 20px #00ffcc, 0 0 60px #00ffcc;
+}
+
+#name {
+    height: 2rem;
+    margin-bottom: 1rem;
+}
+
+#qty {
+    height: 2rem;
+    margin-bottom: 1rem;
+}
+
+#purpose {
+    height: 10rem;
+    margin-bottom: 0.5rem;
+}
+
+#inventory-text {
+  padding-right: 10px;
+}
+
+.input-error {
+  border: 2px solid red;
+}
+
+.checkbox-error {
+  outline: 2px solid red;
+  outline-offset: 2px;
+}

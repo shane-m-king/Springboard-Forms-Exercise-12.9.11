@@ -1,0 +1,28 @@
+.item-card {
+    color:aliceblue;
+    background-color: black;
+    border-color: rgb(232, 210, 216);
+    border-style: inset;
+    margin-bottom: 80px;
+}
+
+#item-name {
+    color:rgb(16, 223, 196);
+    font-size: 1.5rem;
+}
+
+#item-quantity {
+    padding-left: 20px;
+    border-style: outset;
+    margin: 10px;
+}
+
+#item-purpose {
+    padding-left: 20px;
+    border-style: outset;
+    margin: 10px;
+}
+
+#item-purpose-2 {
+    padding-left: 40px;
+}
